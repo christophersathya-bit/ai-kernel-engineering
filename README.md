@@ -22,10 +22,10 @@ Triton kernels run without a card like this: `TRITON_INTERPRET=1 python python/2
 | | [2 CPU or GPU?](https://youtu.be/ndcB3yuUdE4) | |
 | | [3 Inside a GPU](https://youtu.be/WVAmIhhfgEQ) | |
 | | [4 Set Up Your GPU Lab](https://youtu.be/w2jmh4G4itI) | [hello](cuda/04_hello.cu) |
-| **2 CUDA Basics** | 5 Your First CUDA Kernel | [vecadd](cuda/05_vecadd.cu) |
-| | 6 Threads, Blocks and Grids | [brighten an image](cuda/06_brighten.cu) |
-| | 7 Moving Data to the GPU | [copy times](cuda/07_moving_data.cu) |
-| | 8 Time a Kernel Correctly | [three ways to measure](cuda/08_timing.cu) |
+| **2 CUDA Basics** | [5 Your First CUDA Kernel](https://youtu.be/7oLUtdZ24eI) | [vecadd](cuda/05_vecadd.cu) |
+| | [6 Threads, Blocks and Grids](https://youtu.be/rrRVwcH5nyo) | [brighten an image](cuda/06_brighten.cu) |
+| | [7 Moving Data to the GPU](https://youtu.be/YXncyeA_VZE) | [copy times](cuda/07_moving_data.cu) |
+| | [8 Time a Kernel Correctly](https://youtu.be/IuMqOOFaU44) | [three ways to measure](cuda/08_timing.cu) |
 | **3 Memory and Parallel Patterns** | 9 GPU Memory Hierarchy | [memory order](cuda/09_memory_order.cu) |
 | | 10 Using Shared Memory | [blur](cuda/10_blur.cu) |
 | | 11 Reductions and Scans | [sum as a tree](cuda/11_reduction.cu) |
