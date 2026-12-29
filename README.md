@@ -1,6 +1,6 @@
 # AI Kernel Engineering: From Basics to Advanced
 
-Code for the free YouTube course on [Pentyra Science](https://www.youtube.com/playlist?list=PLa6yORnK35_0). A *kernel* is a small program that runs on a graphics card, and AI models are built from them. Every lecture explains the idea first, then shows a practical example.
+Code for the video lectures on [Pentyra Science](https://www.youtube.com/playlist?list=PLa6yORnK35_0). A *kernel* is a small program that runs on a graphics card, and AI models are built from them. Every lecture explains the idea first, then shows a practical example.
 
 Every example checks its own result and prints `PASS` or `FAIL`.
 
