@@ -53,7 +53,7 @@ Triton kernels run without a card like this: `TRITON_INTERPRET=1 python python/2
 | | [47 Stop Speed Regressions](https://youtu.be/86XNxjQFiMQ) | [the missing letter](c/47_speed_regression.c) |
 | | [48 Final Project](https://youtu.be/qGkbDii08Y0) | [82 to 7168 tokens per second, one CPU core](python/35_48_final_project.py) |
 
-Links to the other videos follow when they are published.
+All 48 lectures are online: [full playlist](https://www.youtube.com/playlist?list=PLa6yORnK35_0). Short versions: [Shorts playlist](https://www.youtube.com/playlist?list=PLHIM3SPzWhVA).
 
 ## Measured on a real card
 
